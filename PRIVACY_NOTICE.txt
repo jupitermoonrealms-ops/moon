@@ -1,0 +1,41 @@
+Moon Studio 1.0.0 | Core Edition
+Privacy notice
+
+Publisher: Moon Realms
+Support: jupitermoonrealms@gmail.com
+
+Where your work goes
+Moon saves screenplays, notes and preferences on your device. Core writing
+works offline without an account. Moon does not send your writing to its
+publisher, collect usage analytics or provide cloud sync or email backup.
+If you choose a shared or synced folder, other people or services may get
+copies under that folder's settings.
+
+What stays on disk
+Your workspace holds projects, scripts, notes, project information and
+optional writing preferences in my-memory.md. The local audit log records
+times, actions and relative paths. File names may reveal project details.
+Moon keeps up to 30 generated snapshots per file extension in each version
+folder. Deleting a document or project can also remove its history.
+
+Settings stores your theme and recent workspace, project, document and PDF
+folder paths. Moon may reopen your last document. Learning can store notes,
+accepted or ignored suggestions, text excerpts, prompts, answers and
+corrections. Review and clear feedback in Learning. Turning learning off
+does not erase previous records. Local files are readable by anyone with
+access to them. Keep independent backups.
+
+Preview and printing
+Preview opens a temporary HTML copy in your browser. Printing uses Edge or
+Chrome with a temporary profile and opens the PDF in your reader. Temporary
+files may contain the full document. Moon attempts cleanup, but interruptions
+can leave copies. Browser history, recent files and error messages may
+contain titles or paths.
+
+Your controls
+Use a private folder, check your settings before sharing a computer and
+review files before sharing them. To remove remaining local records, close
+Moon and review your workspace, Settings, Learning, exports, backups and
+temporary files. Protect anything you want to keep first. Windows spelling,
+browsers, PDF readers and storage services have their own privacy
+and network settings.

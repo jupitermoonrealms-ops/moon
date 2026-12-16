@@ -1,0 +1,42 @@
+﻿Moon Studio 1.0.0 | Core Edition
+End-user licence agreement
+
+Publisher: Moon Realms
+Support: jupitermoonrealms@gmail.com
+
+1. Permission
+By installing or using Moon Studio ("Moon"), you accept this agreement with the holder
+of the rights in Moon ("Licensor"). If you disagree, do not use Moon.
+The Licensor grants you a free, non-exclusive licence to install and use
+Moon for personal, educational and professional writing. You may make
+backup copies and share complete, unmodified official copies at no charge
+with this agreement and all notices intact.
+
+2. Ownership
+Moon is closed-source proprietary freeware. The Licensor retains rights
+in Moon. Moon™ is an unregistered trademark of Moon Realms.
+You retain your rights in your writing and exports, including the right
+to use them commercially. You are responsible for permissions for material
+you use. Moon claims no ownership of your work.
+
+3. Limits
+Unless applicable law permits it or the Licensor agrees in writing, do
+not sell Moon, distribute modified versions, remove rights notices or
+present Moon as your own software. These limits do not override rights
+granted under separate third-party licences. See THIRD_PARTY_NOTICES.txt.
+
+4. Local operation
+Core writing works offline. You choose where to save your work. See PRIVACY_NOTICE.txt
+for details about storage, other programs and local processing.
+
+5. Warranty and liability
+Keep independent backups. To the extent allowed by law, Moon is provided
+as is, without a guarantee of uninterrupted operation or error-free
+results. The Licensor excludes liability for indirect or consequential
+loss to the extent permitted by law. Nothing in this agreement limits
+rights, remedies or liabilities that applicable law protects.
+
+6. Ending use
+You may stop using Moon at any time. Permission ends if you materially
+breach these terms. On termination, stop using Moon and remove your
+copies of the software. Keep your own documents and exports.
